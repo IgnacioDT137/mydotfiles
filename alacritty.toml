@@ -1,0 +1,27 @@
+[window]
+opacity = 0.8
+title = "Terminal"
+dynamic_title = true
+
+[colors]
+# Default colors
+primary.background = '#000000'  # Dark background
+primary.foreground = '#ffffff'  # Light text
+
+# Normal colors
+normal.black   = '#000000'  # Darker black
+normal.red     = '#ff5555'  # Bright red
+normal.green   = '#50fa7b'  # Bright green
+normal.yellow  = '#f5ed05'  # Bright yellow
+normal.blue    = '#3e92e6'  # Blue
+normal.magenta = '#cc3ee6'  # Bright magenta
+normal.cyan    = '#3ec8e6'  # Cyan
+normal.white   = '#ffffff'  # White
+
+[font]
+# fonts for terminal
+normal = { family = "JetBrains Mono", style = "Regular" }
+bold = { family = "JetBrains Mono", style = "Bold" }
+italic = { family = "JetBrains Mono", style = "Italic" }
+bold_italic = { family = "JetBrains Mono", style = "Bold Italic" }
+size = 10.0
